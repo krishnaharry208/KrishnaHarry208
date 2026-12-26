@@ -3,7 +3,7 @@
 </div>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/krishnaharry208/KrishnaHarry208/main/github-metrics.svg?v=b1616b62a560" alt="GitHub Metrics" width="550" style="max-width: 100%; height: auto; position: relative; left: -19px;" />
+  <img src="https://raw.githubusercontent.com/krishnaharry208/KrishnaHarry208/main/github-metrics.svg?v=e9ba8fe5f2b8" alt="GitHub Metrics" width="550" style="max-width: 100%; height: auto; position: relative; left: -19px;" />
 </p>
 
 
